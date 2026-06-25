@@ -1,0 +1,13 @@
+future
+tabulate
+scikit-optimize
+scikit-learn
+bokeh
+backtesting
+matplotlib
+numpy
+yfinance
+plotly
+nbformat
+openpyxl
+ipykernel
